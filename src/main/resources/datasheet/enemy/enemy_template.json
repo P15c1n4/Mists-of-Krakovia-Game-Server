@@ -1,0 +1,16 @@
+{
+  "version": 1.0,
+  "enemy_templates": {
+    "1": {
+      "template_id": 1,
+      "box_left_x": 0,
+      "box_right_x": 32,
+      "up_box_y": 32,
+      "down_box_y": 0,
+      "aggro_size": 64,
+      "aggro_end_size": 128,
+      "max_move_distance": 128,
+      "type": "ENEMY"
+    }
+  }
+}

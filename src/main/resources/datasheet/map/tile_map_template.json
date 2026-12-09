@@ -1,0 +1,35 @@
+{
+  "version": 1.0,
+  "tile_map_template": {
+    "1": {
+      "id": 1,
+      "name": "ROCK",
+      "solid": true
+    },
+    "2": {
+      "id": 2,
+      "name": "WOOD",
+      "solid": true
+    },
+    "3": {
+      "id": 3,
+      "name": "GRASS",
+      "solid": false
+    },
+    "4": {
+      "id": 4,
+      "name": "EARTH",
+      "solid": false
+    },
+    "5": {
+      "id": 5,
+      "name": "WATER",
+      "solid": true
+    },
+    "6": {
+      "id": 6,
+      "name": "TREE",
+      "solid": true
+    }
+  }
+}
